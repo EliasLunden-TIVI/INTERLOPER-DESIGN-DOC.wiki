@@ -5,3 +5,10 @@
 # Welcome!
 
 **Welcome to the INTERLOPER design repository!**
+
+- Features an deep look into the games funementals, lore, art and gameplay.
+- "At your service"
+
+
+> [!Tip]
+> The table of contents can be found on the right side of the screen!
