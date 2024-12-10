@@ -33,5 +33,7 @@
 > Around ~80% base chance to block incoming fire
 > Complete concealment
 - Allows bracing [No mounting!]
+- Can only be penetrated by special weapons
 
+## Door
 
