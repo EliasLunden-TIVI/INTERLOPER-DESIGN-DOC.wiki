@@ -59,6 +59,16 @@ _- Achievements will be divided into three categories:_
 - Get killed by your own utility
 > How did this happen?
 
+### Block that!
+- Shoot a shielded enemy trough the shield visor.
+
+### Parry this!
+- Kill a charging swordsman with a firearm
+> Melee enemies move the same turn you do a action. I.E when you shoot something the enemy moves.
+
+### Parry this you Filthy casual!
+- Kill a charging swordsman with a explosive
+> Melee enemies move the same turn you do a action. I.E when you shoot something the enemy moves.
 
 Stalker
 Interloper
