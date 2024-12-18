@@ -12,6 +12,25 @@ _- Achievements will be divided into three categories:_
 
 # Soft Achievements:
 
+### Cold open
+- Complete the mission "Operation Brightstar"
+
+### Fallen star
+- Complete the mission "Operation Brightstar" on Interloper difficulty.
+> "Interloper" is the max mode. Realism mode. I.E Cod Hardcore difficulties.
+
+### Left Behind
+- Complete the mission "Aftershocks"
+
+### A.W.O.L
+- Complete the mission "Aftershocks" on Interloper difficulty
+> "Interloper" is the max mode. Realism mode. I.E Cod Hardcore difficulties.
+
+### Intruder
+- Complete the mission "Perimeter Breach"
+### Interloper
+- Complete the mission "Perimeter Breach on Interloper difficulty"
+
 # Challenge achievements:
 
 ### Blast-zone:
@@ -69,6 +88,22 @@ _- Achievements will be divided into three categories:_
 ### Parry this you Filthy casual!
 - Kill a charging swordsman with a explosive
 > Melee enemies move the same turn you do a action. I.E when you shoot something the enemy moves.
+
+### Charge Set!
+- Incapacitate or kill an enemy with a breach charge
+> Must be attached to a door. Enemies near the door will be caught in the blast or be hit with the door.
+
+### The Excecutioner
+- Finish an mission with all enemies dead.
+> "Spare Precisely Zero"
+
+### The Pacifier
+- Finish an mission without killing a single enemy. Incapacitations are fair game.
+
+### The Phantom 
+- Finish a mission without being detected once while never incapacitating or killing a single enemy
+> Self explanatory
+###
 
 Stalker
 Interloper
