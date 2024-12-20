@@ -108,3 +108,34 @@ _- Achievements will be divided into three categories:_
 Stalker
 Interloper
 
+# Challenge achievements
+
+### Geneva-Suggestion
+- Infringe the following laws of war: ... You sick bastard!
+
+- Use of Incendiary weapons
+- Use of Chemical weapons
+- Use of Biological weapons
+- Use of uncontrolled fragmentation devices such as landmines.
+- Torture
+- Graverobbing
+- Infliction of unneeded harm 
+- Abandonment of wounded enemy troops.
+- Execution of enemy troops.
+
+### Data-Logger
+- Collect every piece of collectable files, documents, messages and notes.
+
+### On-site Souvenir
+- Collect every collectable prop; Gear, ID cards, …
+
+### True Interloper
+- Finish the campaign on Interloper difficulty
+
+### Honored Interloper:
+- 100% The game. Collect all items, finish every mission and unlock every achievement.
+
+### 01000101 01100011 01101000 01101111:
+- Finish the epilogue mission "NULL.Operation.Data-Not_found"
+> Who am i?
+> Why am i?
