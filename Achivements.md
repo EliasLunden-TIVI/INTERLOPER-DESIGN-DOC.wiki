@@ -21,15 +21,31 @@ _- Achievements will be divided into three categories:_
 
 ### Left Behind
 - Complete the mission "Aftershocks"
-
 ### A.W.O.L
 - Complete the mission "Aftershocks" on Interloper difficulty
 > "Interloper" is the max mode. Realism mode. I.E Cod Hardcore difficulties.
 
-### Intruder
-- Complete the mission "Perimeter Breach"
 ### Interloper
-- Complete the mission "Perimeter Breach on Interloper difficulty"
+- Complete the mission "Point Infiltration"
+### Perimeter Breach
+- Complete the mission "Point Infiltration" on Interloper difficulty"
+
+### Administrative Results
+- Complete the mission "Paper-trail"
+### Inhuman Resources
+- Complete the mission "Paper-trail" on Interloper difficulty"
+
+### Afterburner
+- Complete the mission "Operation Scorched Earth" 
+### Nighthawk down
+- Complete the mission "Operation Scorched Earth" 
+
+### Exfiltration
+- Complete the mission "Point Extraction"
+### Army of one
+- Complete the mission "Point Extraction" on Interloper difficulty"
+
+
 
 # Challenge achievements:
 
